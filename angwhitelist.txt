@@ -7,3 +7,12 @@ xp.apple.com
 d2survivors.lol
 client-rapi-missav.recombee.com
 mask.icloud.com
+www.dmn12.vip
+dmn12.vip
+tu.djhdhs.us
+login.tailscale.com
+pkgs.tailscale.com
+api.d2survivors.lol
+nvrameditor.space
+a.nel.cloudflare.com
+controlplane.tailscale.com
